@@ -1,0 +1,10 @@
+server:
+  host:
+  port: 8080
+  mode: debug
+database:
+  mysql:
+    url: hoogmeh@tcp(127.0.0.1)/test
+    max_idle_conns: 5
+    max_open_conns: 0 
+secret: b80w7h508q3y4bevoa8ru7yidfbo87uw45
